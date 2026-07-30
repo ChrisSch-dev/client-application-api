@@ -11,7 +11,7 @@
   "dependencies": {
     "@sapphire/snowflake": "^3.5.5",
     "dotenv": "^16.5.0",
-    "express": "^5.1.0",
+    "express": "^5.2.1",
     "express-rate-limit": "^7.5.0",
     "glob": "^10.3.3",
     "node-fetch": "^2.6.5",

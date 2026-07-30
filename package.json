@@ -1,0 +1,22 @@
+{
+  "name": "client-application-api",
+  "version": "1.0.0",
+  "description": "API for fetching Client Application Command, Organized. Designed for Galaxies",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "ChrisSch-dev",
+  "license": "ISC",
+  "dependencies": {
+    "@sapphire/snowflake": "^3.5.5",
+    "dotenv": "^16.5.0",
+    "express": "^5.1.0",
+    "express-rate-limit": "^7.5.0",
+    "glob": "^10.3.3",
+    "node-fetch": "^2.6.5",
+    "path": "^0.12.7",
+    "pg": "^8.15.6",
+    "sequelize": "^6.37.7"
+  }
+}
